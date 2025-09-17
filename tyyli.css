@@ -1,0 +1,83 @@
+/* *{border: 2px lime solid;} /* testirajaus, poista lopuksi */ 
+
+@import url('https://fonts.googleapis.com/css2?family=Lilita+One&family=Oleo+Script:wght@400;700&family=Russo+One&display=swap');
+
+* {box-sizing: border-box;} /*laatikon leveys pysyy samana vaikka padding arvoa tulee*/
+
+body{
+    color:rgb(106, 63, 106); /* tekstin väri */
+    background-color:rgb(130, 88, 62); /*taustan väri*/
+    font-family: Verdana, Geneva, Tahoma, sans-serif; /* fontti */
+    /*background-image: url();*/
+}
+
+nav{
+    text-align: center; /* keskittää navigaation */
+}
+
+nav a{
+    font-size: 26px;
+    text-decoration: none; /* poistaa alleviivauksen */
+    color: black;
+    background-color: mediumvioletred;
+    border: rgb(25, 25, 25), solid 2px; /* reunoitus */
+    padding: 5px;
+    margin-bottom: 10px;
+    display: inline-block; /* tekee linkeistä lohkoja, esitystyyppi mahdollistaa leveyden annon */
+    width: 8em;
+}
+
+nav a:hover{
+    background-color: violet; /* hover väri */
+    color: white; /* hover tekstin väri */
+}
+
+.sivulla{
+    background-color: violet; /* aktiivisen sivun väri */
+    color: white; /* aktiivisen sivun tekstin väri */
+}
+h1{
+    font-family: "lilita one", sans-serif; /* fontti google fontsista */
+    font-weight: 400;
+    font-style: normal;
+    margin-left: 375px;
+    color: orange; /* otsikon väri */
+    text-shadow: 5px, 5px, 5px, pink; /* varjostus */
+}
+
+h2{
+    color: chartreuse; /* alaotsikon väri */
+    font-family: "Oleo Script", system-ui, sans-serif; 
+    padding-top: 20px;
+}
+
+p{
+    font-family: "Russo One", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.keskitys{
+    text-align: center; /* keskittää tekstin */
+    margin:auto; /* keskittää lohkon */
+}
+
+.punainen{
+    color: red; /* punainen teksti */
+}
+
+/*id määritys*/
+#eka{
+    color: rgb(70, 129, 175); 
+}
+
+main{
+    width:100%; /*suhteellinen leveys*/
+    max-width: 1000px; /*maksimileveys*/
+    margin: auto; /*keskitys*/
+    padding: 30px;
+    background-color: grey;
+    border-radius: 100px;
+    border: 3px whitesmoke dotted;
+    box-shadow: 8px 8px 15px black;
+}
